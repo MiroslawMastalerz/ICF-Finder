@@ -102,12 +102,12 @@ The data comes from the Polish edition of the WHO classification. Use the **O ap
 
 ### Windows
 
-![Wyszukiwanie i szczegóły kodu w ICF Finder na Windows](images/windows.jpg)
+![Wyszukiwanie i szczegóły kodu w ICF Finder na Windows](images/windows.png)
 
 ### Android
 
-![ICF Finder na telefonie z Androidem](images/android.jpg)
+![ICF Finder na telefonie z Androidem](images/android.png)
 
 ### macOS
 
-![Wyszukiwanie i szczegóły kodu w ICF Finder na macOS](images/macos.jpg)
+![Wyszukiwanie i szczegóły kodu w ICF Finder na macOS](images/macos.jpeg)
