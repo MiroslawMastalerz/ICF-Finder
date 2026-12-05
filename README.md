@@ -46,7 +46,7 @@ W kategorii **E** wybierz **Bariera (.)** lub **Ułatwienie (+)**. Zapis `e310.2
 - **Zuzanna Zatorowska**, fizjoterapeutka · pomysł, konsultacje merytoryczne i testy funkcjonalne.
 - **Mirosław Mastalerz** · projekt techniczny i oprogramowanie.
 
-Dane pochodzą z polskiego wydania klasyfikacji WHO. W aplikacji szczegóły wersji i licencje komponentów znajdziesz pod ikoną informacji **O aplikacji**. [Polskie wydanie klasyfikacji ICF](https://www.csioz.gov.pl/fileadmin/user_upload/icf/icf_polish_version_z_poprawkami_2_5e81adf65d3d0.pdf)
+Dane pochodzą z polskiego wydania klasyfikacji WHO. W aplikacji szczegóły wersji i licencje komponentów znajdziesz pod ikoną informacji **O aplikacji**. [Polskie wydanie klasyfikacji ICF](https://www.cez.gov.pl/fileadmin/user_upload/icf/icf_polish_version_z_poprawkami_2_5e81adf65d3d0.pdf)
 
 © 2026 Mirosław Mastalerz · oprogramowanie ICF Finder
 
@@ -94,7 +94,7 @@ For category **E**, choose **Bariera (.)** (Barrier) or **Ułatwienie (+)** (Fac
 - **Zuzanna Zatorowska**, physiotherapist · original concept, subject-matter consultation, and functional testing.
 - **Mirosław Mastalerz** · technical design and software development.
 
-The data comes from the Polish edition of the WHO classification. Use the **O aplikacji** (About) information button to find the app version and third-party component licenses. [Polish edition of ICF](https://www.csioz.gov.pl/fileadmin/user_upload/icf/icf_polish_version_z_poprawkami_2_5e81adf65d3d0.pdf)
+The data comes from the Polish edition of the WHO classification. Use the **O aplikacji** (About) information button to find the app version and third-party component licenses. [Polish edition of ICF](https://www.cez.gov.pl/fileadmin/user_upload/icf/icf_polish_version_z_poprawkami_2_5e81adf65d3d0.pdf)
 
 © 2026 Mirosław Mastalerz · ICF Finder software
 
@@ -129,3 +129,7 @@ Your support is entirely voluntary.
 
 Wsparcie jest całkowicie dobrowolne.
 
+---
+
+<sub>Źródło klasyfikacji: WHO / polskie wydanie ICF (CSIOZ/CeZ). Aplikacja jest niezależnym, bezpłatnym narzędziem offline i nie jest oficjalnym produktem WHO ani Centrum e-Zdrowia.</sub><br>
+<sub>Classification source: WHO / Polish edition of ICF (CSIOZ/CeZ). Independent, free offline tool; not an official product of WHO or Centrum e-Zdrowia.</sub>
