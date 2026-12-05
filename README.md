@@ -113,9 +113,9 @@ The data comes from the Polish edition of the WHO classification. Use the **O ap
 ![Wyszukiwanie i szczegóły kodu w ICF Finder na macOS](images/macos.jpeg)
 
 
-If you like my software and find it useful in your work or automotive hobby, feel free to buy me a coffee! ;)
+If you like my software and find it useful in your work or hobby, feel free to buy me a coffee! ;)
 
-Jeżeli program Ci się podoba i jest przydatny w Twojej pracy lub zabawie z samochodami, możesz postawić mi kawę. ;)
+Jeżeli program Ci się podoba i jest przydatny w Twojej pracy lub hobby, możesz postawić mi kawę. ;)
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-Support%20me-orange?style=for-the-badge)](https://buycoffee.to/asdero)
 
